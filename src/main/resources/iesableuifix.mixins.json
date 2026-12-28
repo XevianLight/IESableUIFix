@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.xevianlight.iesableuifix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["BlockEntityInventoryMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
